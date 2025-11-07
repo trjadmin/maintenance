@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Under Maintenance</title>
+  <style>
+    /* Reset & base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      width: 100%;
+      background: url('https://thereturnjourney.imgix.net/AstroJs/Dashboard/Cover/bg-tab.webp') 
+                  no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Optional overlay for better text visibility */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 0;
+    }
+
+    img {
+      width: 220px;
+      max-width: 80%;
+      height: auto;
+      margin-bottom: 25px;
+      animation: float 3s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    h2, h1, p, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      font-size: 16px;
+      color: #f0f0f0;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    p {
+      font-size: 16px;
+      color: #ddd;
+      max-width: 480px;
+      line-height: 1.6;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 14px;
+      color: #ccc;
+      text-align: center;
+      width: 100%;
+      z-index: 1;
+    }
+
+    /* Responsive design */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 14px;
+      }
+      img {
+        width: 150px;
+      }
+    }
+
+    /* Floating animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+</head>
+<body>
+  <img src="https://thereturnjourney.imgix.net/AstroJs/Dashboard/Cover/panda-tab.png" alt="Maintenance" />
+  <h2>WE ARE COMING BACK SOON</h2>
+  <h1>The website is under maintenance!</h1>
+  <p>Someone has kidnapped our site. We’re negotiating ransom and will be back online shortly 🚀</p>
+
+  <footer>© 2025 The Return Journey</footer>
+</body>
+</html>
